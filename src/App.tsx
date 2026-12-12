@@ -13,6 +13,7 @@ import { TreeDetailModal } from './components/TreeDetailModal';
 import { AnimalDetailModal } from './components/AnimalDetailModal';
 import { TraceabilityModal } from './components/TraceabilityModal';
 import { ToastContainer, playNotificationSound } from './components/ToastContainer';
+import { OfflineIndicator } from './components/PWAInstallButton';
 import { PredictiveIrrigationView } from './components/PredictiveIrrigationView';
 import { ResourceConsumptionView } from './components/ResourceConsumptionView';
 import { WeeklyAgronomicSummaryView } from './components/WeeklyAgronomicSummaryView';
@@ -413,6 +414,7 @@ export default function App() {
     <div className="min-h-screen bg-[#F4F7F4] dark:bg-[#08120B] flex flex-col font-sans text-stone-900 dark:text-stone-100 antialiased selection:bg-emerald-200 selection:text-emerald-900 transition-colors duration-200 overflow-x-hidden">
       {/* Toast Notification Container (RTL Floating Alerts) */}
       <ToastContainer toasts={toasts} onDismiss={dismissToast} />
+      <OfflineIndicator />
 
       {/* Top Application Navbar */}
       <Navbar

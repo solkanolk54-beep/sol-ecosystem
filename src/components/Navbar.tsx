@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Sprout, Smartphone, Monitor, Database, Server, Code, Sparkles, Bell, AlertOctagon, Syringe, Droplets, Fuel, FileText } from 'lucide-react';
 import { ToastNotificationItem } from '../types';
 import { ThemeToggle } from './ThemeToggle';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface NavbarProps {
   activeTab: 'mobile_simulator' | 'full_dashboard' | 'predictive_irrigation' | 'resource_consumption' | 'weekly_summary' | 'step1_sql' | 'step2_express' | 'step3_flutter';
@@ -227,6 +228,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                 </>
               )}
             </div>
+
+            {/* PWA Install Button */}
+            <PWAInstallButton />
 
             {/* AI Action Button */}
             <button
